@@ -103,11 +103,9 @@ DELETE	/tickets/{id}	Remover ticket
 📈 Melhorias Futuras
 Autenticação e autorização
 Filtros e busca de tickets
-Paginação no frontend
-Testes automatizados
-Feedback visual mais avançado (loading, animações)
-Deploy em ambiente cloud
+Paginação no frontend (foi implementado no back-end)
 
+obs: foi deixado a rota comentado no arquivo API pois uma rota é a local e a outra é a rota do docker! 
 
 🧑‍💻 Considerações
 
